@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Portfólio pessoal de Caio Pereira, estudante de Análise e Desenvolvimento de Sistemas."
+  >
+  <title>Caio Pereira | Portfólio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo" id="inicio">
+    <div class="container topo-conteudo">
+      <div>
+        <p class="marca">Portfólio Pessoal</p>
+        <h1>Caio Pereira</h1>
+      </div>
+
+      <div class="acoes-topo">
+        <button
+          class="botao-menu"
+          id="botao-menu"
+          type="button"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="menu-navegacao"
+        >
+          Menu
+        </button>
+        <button class="botao-tema" id="botao-tema" type="button" aria-label="Alternar tema">
+          Tema escuro
+        </button>
+      </div>
+    </div>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <div class="container">
+        <ul id="menu-navegacao">
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Seção de apresentação pessoal -->
+    <section class="card" id="sobre">
+      <h2>Sobre mim</h2>
+      <p>
+        Meu nome é <strong>Caio Pereira da Silva</strong>. Sou estudante de
+        <strong>Análise e Desenvolvimento de Sistemas</strong> e venho direcionando
+        meus estudos para a área de tecnologia, com foco em desenvolvimento Back-End.
+      </p>
+      <p>
+        Atualmente, meus principais estudos estão voltados para <strong>Java</strong>,
+        lógica de programação e <strong>bancos de dados relacionais</strong>.
+      </p>
+      <p>
+        Minha experiência anterior na logística contribuiu para o desenvolvimento de
+        habilidades como organização, raciocínio lógico e atenção aos processos.
+      </p>
+      <p>
+        Meu objetivo é continuar evoluindo profissionalmente e participar da criação
+        de sistemas eficientes, funcionais e bem estruturados.
+      </p>
+    </section>
+
+    <section class="card" id="formacao">
+      <h2>Formação</h2>
+      <div class="grid-duas-colunas">
+        <div>
+          <h3>Formação acadêmica</h3>
+          <ul class="lista-info">
+            <li><strong>Curso:</strong> Análise e Desenvolvimento de Sistemas</li>
+            <li><strong>Instituição:</strong> Uninter</li>
+            <li><strong>Semestre atual:</strong> 2º semestre</li>
+            <li><strong>Previsão de conclusão:</strong> 12/2027</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Idiomas e foco atual</h3>
+          <ul class="lista-info">
+            <li><strong>Português:</strong> nativo</li>
+            <li><strong>Inglês:</strong> em desenvolvimento para leitura técnica</li>
+            <li><strong>Foco de estudos:</strong> Java, lógica e banco de dados</li>
+            <li><strong>Objetivo:</strong> atuar com desenvolvimento Back-End</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="portfolio">
+      <h2>Portfólio</h2>
+      <p>
+        Abaixo está um projeto já publicado, que demonstra minha prática com estruturação
+        de páginas e desenvolvimento web.
+      </p>
+
+      <div class="portfolio-item">
+        <h3>Projeto Web Publicado</h3>
+        <p>
+          Projeto disponível online para visualização em navegador.
+        </p>
+        <a
+          class="link-portfolio"
+          href="https://projeto-att.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Acessar projeto
+        </a>
+      </div>
+    </section>
+
+    <section class="card" id="contato">
+      <h2>Contato</h2>
+      <p class="texto-contato">
+        Se quiser entrar em contato, preencha o formulário abaixo. O envio é simulado,
+        conforme solicitado na atividade.
+      </p>
+
+      <div class="contato-grid">
+        <div class="contato-info">
+          <h3>Informações</h3>
+          <p><strong>Nome:</strong> Caio Pereira da Silva</p>
+          <p><strong>E-mail:</strong> caio_br.x@hotmail.com</p>
+          <p><strong>Área de interesse:</strong> Desenvolvimento Back-End</p>
+        </div>
+
+        <form id="form-contato" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Digite seu nome">
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="Digite seu e-mail">
+
+          <label for="mensagem">Mensagem</label>
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="5"
+            placeholder="Digite sua mensagem"
+          ></textarea>
+
+          <button class="botao-enviar" type="submit">Enviar mensagem</button>
+          <p id="mensagem-formulario" class="mensagem-formulario" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>© 2026 Caio Pereira. Desenvolvido com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
